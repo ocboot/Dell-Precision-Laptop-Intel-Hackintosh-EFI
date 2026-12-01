@@ -1,0 +1,92 @@
+{
+  "repo": "Dell-Precision-Laptop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Dell Precision Laptop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Precision Laptop Intel (10 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "dell",
+    "precision"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Dell/Precision/Precision 3530-Latitude 5491 5591",
+      "slug": "dell-precision-3530-latitude-5491-5591-efi",
+      "title_en": "Dell Precision 3530-Latitude 5491 5591",
+      "folder": "Dell-Precision-3530-Latitude-5491-5591",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/Precision 3541 - Latitude 5401 5501",
+      "slug": "dell-precision-3541-latitude-5401-5501-efi",
+      "title_en": "Dell Precision 3541 - Latitude 5401 5501",
+      "folder": "Dell-Precision-3541-Latitude-5401-5501",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/5510",
+      "slug": "dell-precision-5510-efi",
+      "title_en": "Dell Precision 5510",
+      "folder": "Dell-Precision-5510",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/5520",
+      "slug": "dell-precision-5520-efi",
+      "title_en": "Dell Precision 5520",
+      "folder": "Dell-Precision-5520",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/5530",
+      "slug": "dell-precision-5530-efi",
+      "title_en": "Dell Precision 5530",
+      "folder": "Dell-Precision-5530",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/5540",
+      "slug": "dell-precision-5540-efi",
+      "title_en": "Dell Precision 5540",
+      "folder": "Dell-Precision-5540",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/7540 7740",
+      "slug": "dell-precision-7540-7740-efi",
+      "title_en": "Dell Precision 7540 7740",
+      "folder": "Dell-Precision-7540-7740",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/7710 7510",
+      "slug": "dell-precision-7710-7510-efi",
+      "title_en": "Dell Precision 7710 7510",
+      "folder": "Dell-Precision-7710-7510",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/7730 7530",
+      "slug": "dell-precision-7730-7530-efi",
+      "title_en": "Dell Precision 7730 7530",
+      "folder": "Dell-Precision-7730-7530",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Precision/7750 7550",
+      "slug": "dell-precision-7750-7550-efi",
+      "title_en": "Dell Precision 7750 7550",
+      "folder": "Dell-Precision-7750-7550",
+      "version": "1.0.8"
+    }
+  ]
+}
