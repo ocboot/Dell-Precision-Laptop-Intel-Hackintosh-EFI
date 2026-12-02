@@ -17,16 +17,16 @@
 
 ## Supported Models
 
-- **Dell Precision 3530-Latitude 5491 5591** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3530-Latitude-5491-5591-EFI.7z) · [Details](https://ocboot.com/dell-precision-3530-latitude-5491-5591-efi/)
-- **Dell Precision 3541 - Latitude 5401 5501** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3541-Latitude-5401-5501-EFI.7z) · [Details](https://ocboot.com/dell-precision-3541-latitude-5401-5501-efi/)
-- **Dell Precision 5510** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5510-EFI.7z) · [Details](https://ocboot.com/dell-precision-5510-efi/)
-- **Dell Precision 5520** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5520-EFI.7z) · [Details](https://ocboot.com/dell-precision-5520-efi/)
-- **Dell Precision 5530** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5530-EFI.7z) · [Details](https://ocboot.com/dell-precision-5530-efi/)
-- **Dell Precision 5540** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5540-EFI.7z) · [Details](https://ocboot.com/dell-precision-5540-efi/)
-- **Dell Precision 7540 7740** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7540-7740-EFI.7z) · [Details](https://ocboot.com/dell-precision-7540-7740-efi/)
-- **Dell Precision 7710 7510** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7710-7510-EFI.7z) · [Details](https://ocboot.com/dell-precision-7710-7510-efi/)
-- **Dell Precision 7730 7530** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7730-7530-EFI.7z) · [Details](https://ocboot.com/dell-precision-7730-7530-efi/)
-- **Dell Precision 7750 7550** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7750-7550-EFI.7z) · [Details](https://ocboot.com/dell-precision-7750-7550-efi/)
+- **Dell Precision 3530-Latitude 5491 5591** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3530-Latitude-5491-5591-EFI.7z) · [Details](https://ocboot.com/dell-precision-3530-latitude-5491-5591-hackintosh-efi/)
+- **Dell Precision 3541 - Latitude 5401 5501** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-3541-Latitude-5401-5501-EFI.7z) · [Details](https://ocboot.com/dell-precision-3541-latitude-5401-5501-hackintosh-efi/)
+- **Dell Precision 5510** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5510-EFI.7z) · [Details](https://ocboot.com/dell-precision-5510-hackintosh-efi/)
+- **Dell Precision 5520** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5520-EFI.7z) · [Details](https://ocboot.com/dell-precision-5520-hackintosh-efi/)
+- **Dell Precision 5530** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5530-EFI.7z) · [Details](https://ocboot.com/dell-precision-5530-hackintosh-efi/)
+- **Dell Precision 5540** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-5540-EFI.7z) · [Details](https://ocboot.com/dell-precision-5540-hackintosh-efi/)
+- **Dell Precision 7540 7740** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7540-7740-EFI.7z) · [Details](https://ocboot.com/dell-precision-7540-7740-hackintosh-efi/)
+- **Dell Precision 7710 7510** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7710-7510-EFI.7z) · [Details](https://ocboot.com/dell-precision-7710-7510-hackintosh-efi/)
+- **Dell Precision 7730 7530** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7730-7530-EFI.7z) · [Details](https://ocboot.com/dell-precision-7730-7530-hackintosh-efi/)
+- **Dell Precision 7750 7550** — [EFI Download](https://github.com/ocboot/Dell-Precision-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Dell-Precision-7750-7550-EFI.7z) · [Details](https://ocboot.com/dell-precision-7750-7550-hackintosh-efi/)
 
 ## Installation Guide
 
