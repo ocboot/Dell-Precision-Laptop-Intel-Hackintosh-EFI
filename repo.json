@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Dell Precision Laptop Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Precision Laptop Intel (10 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Dell Precision Laptop Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
